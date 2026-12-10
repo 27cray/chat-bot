@@ -1,5 +1,5 @@
-name = input("What is your name? ")
-print(f"Hello, {name} It's great to chat with you.")
+name = input("Hi! What is your name? ")
+print("Nice to meet you,", name, "!")
 favorite_color = input("What is your favorite color? ")
 print(f"Wow, {favorite_color} is a cool color!")
 hobby = input("What is your favorite hobby? ")
