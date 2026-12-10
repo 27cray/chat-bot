@@ -1,0 +1,8 @@
+name = input("What is your name? ")
+print(f"Hello, {name} It's great to chat with you.")
+favorite_color = input("What is your favorite color? ")
+print(f"Wow, {favorite_color} is a cool color!")
+hobby = input("What is your favorite hobby? ")
+print(f"That's awesome! I think {hobby} sounds like a lot of fun!")
+dream_vacation = input("If you could go anywhere in the world, where would you go? ")
+print(f"{dream_vacation} sounds like an amazing place to visit!")
